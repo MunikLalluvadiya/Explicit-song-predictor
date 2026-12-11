@@ -43,14 +43,20 @@ Final model: Random Forest, with a PR-AUC of 0.62 (random guessing would give ab
 
 ## Try it yourself
 
-1. Install the libraries: `pip install pandas scikit-learn joblib`
-2. Open `Model_Testing.py` and change the values of the song (danceability, energy, speechiness, genre and so on)
-3. Run: `python Model_Testing.py`
+**Live app:** add your Streamlit link here
 
-It prints the probability of the song being explicit and the final answer.
+Or run it on your computer:
+
+1. Install the libraries: `pip install streamlit pandas scikit-learn joblib`
+2. Run: `streamlit run app.py`
+3. Keep the default values or change them, then click Predict
+
+It shows the probability of the song being explicit and the final answer.
 
 ## Files
 
 - `data/` : the dataset
+- `notebooks/` : EDA, cleaning and all the model notebooks
 - `models/` : the saved model
+- `app.py` : Streamlit app
 - `Model_Testing.py` : script to test the model on one song
