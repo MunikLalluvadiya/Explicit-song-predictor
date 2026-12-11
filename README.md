@@ -44,8 +44,8 @@ Final model: Random Forest, with a PR-AUC of 0.62 (random guessing would give ab
 ## Try it yourself
 
 1. Install the libraries: `pip install pandas scikit-learn joblib`
-2. Open `testing.py` and change the values of the song (danceability, energy, speechiness, genre and so on)
-3. Run: `python testing.py`
+2. Open `Model_Testing.py` and change the values of the song (danceability, energy, speechiness, genre and so on)
+3. Run: `python Model_Testing.py`
 
 It prints the probability of the song being explicit and the final answer.
 
@@ -53,4 +53,4 @@ It prints the probability of the song being explicit and the final answer.
 
 - `data/` : the dataset
 - `models/` : the saved model
-- `testing.py` : script to test the model on one song
+- `Model_Testing.py` : script to test the model on one song
