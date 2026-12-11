@@ -1,3 +1,5 @@
+Live Demo : https://muniklalluvadiya-explicit-song-predictor-app-opjtkf.streamlit.app/
+
 # Explicit Song Predictor
 
 A machine learning project that predicts whether a Spotify song is **explicit** (has adult or abusive lyrics) or not, using only the song's audio features.
